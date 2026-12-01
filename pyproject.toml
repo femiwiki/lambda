@@ -13,11 +13,11 @@ lint = [
   "ty==0.0.91",
 ]
 mastodon-boost = [
-  "mastodon-py>=2.3.3",
+  "mastodon-py>=2.4.0",
 ]
 mastodon-discord = [
   "html2text>=2025.4.15",
-  "mastodon-py>=2.3.3",
+  "mastodon-py>=2.4.0",
   "requests>=2.34.2",
 ]
 sns-discord = [
