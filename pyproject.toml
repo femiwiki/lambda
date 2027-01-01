@@ -6,7 +6,7 @@ requires-python = ">=3.13"
 [dependency-groups]
 dev = ["boto3"]
 grafana-github = [
-  "pygithub>=2.10.0",
+  "pygithub>=2.11.0",
 ]
 lint = [
   "ruff==0.17.6",
