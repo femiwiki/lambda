@@ -9,7 +9,7 @@ grafana-github = [
   "pygithub>=2.11.0",
 ]
 lint = [
-  "ruff==0.17.6",
+  "ruff==0.17.8",
   "ty==0.0.109",
 ]
 mastodon-boost = [
